@@ -49,7 +49,8 @@ struct LauncherWidgetView: View {
     let entry: LauncherEntry
 
     private var isLarge: Bool { family == .systemLarge }
-    private var maxApps: Int { isLarge ? 7 : 3 }
+    // 6 líneas caben en el widget grande del iPhone mini (≈ 329×345 pt)
+    private var maxApps: Int { isLarge ? 6 : 3 }
     private let hubURL = URL(string: "minimallayer://hub")!
 
     var body: some View {
@@ -65,7 +66,7 @@ struct LauncherWidgetView: View {
             ForEach(Array(entry.apps.prefix(maxApps))) { app in
                 Link(destination: app.launchURL) {
                     Text(app.name.lowercased())
-                        .font(.system(size: isLarge ? 24 : 18, design: .monospaced))
+                        .font(.system(size: isLarge ? 22 : 17, design: .monospaced))
                         .foregroundStyle(.white)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
