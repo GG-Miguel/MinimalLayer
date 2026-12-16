@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyLists-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.tuusuario.minimallayer</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>minimallayer</string>
+			</array>
+		</dict>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Para guardar tareas con «-» y mostrar tus pendientes en el hub.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Para guardar tareas con «-» y mostrar tus pendientes en el hub.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Para mostrar los eventos de hoy en el hub.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Para mostrar los eventos de hoy en el hub.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Para encontrar el número de un contacto con los comandos wa, @ y tel.</string>
+</dict>
+</plist>
