@@ -142,12 +142,12 @@ enum Guides {
     """
 
     static let quickAccess = """
-    Botón de Acción (iPhone 15 Pro y posteriores):
-    Ajustes > Botón de Acción > Atajo > MinimalLayer > «Barra de comandos».
-
-    Doble toque trasero:
+    Doble toque trasero (iPhone 8 y posteriores, incluido el 13 mini):
     1. En Atajos crea un atajo con la acción «Barra de comandos» (MinimalLayer).
     2. Ajustes > Accesibilidad > Tocar > Tocar atrás > Doble toque > elige ese atajo.
+
+    Botón de Acción (solo iPhone 15 Pro y posteriores):
+    Ajustes > Botón de Acción > Atajo > MinimalLayer > «Barra de comandos».
 
     Siri / Spotlight:
     «Nueva tarea en MinimalLayer», «Nota rápida en MinimalLayer».
