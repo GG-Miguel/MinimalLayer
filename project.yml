@@ -1,0 +1,48 @@
+name: MinimalLayer
+options:
+  bundleIdPrefix: com.tuusuario
+  developmentLanguage: es
+  deploymentTarget:
+    iOS: "17.0"
+
+settings:
+  base:
+    MARKETING_VERSION: "1.1"
+    CURRENT_PROJECT_VERSION: "2"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  # ---------- App principal (hub + barra de comandos + intents) ----------
+  MinimalLayer:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/App
+      - path: Sources/Shared
+    dependencies:
+      - target: MinimalLayerWidget      # se incrusta en PlugIns/ automáticamente
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tuusuario.minimallayer
+        INFOPLIST_FILE: Config/App-Info.plist   # se fusiona con las claves generadas
+        INFOPLIST_KEY_CFBundleDisplayName: MinimalLayer
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+
+  # ---------- Widget de pantalla de inicio ----------
+  MinimalLayerWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Sources/Widget
+      - path: Sources/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tuusuario.minimallayer.widget
+        INFOPLIST_FILE: Config/Widget-Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Minimal
+        APPLICATION_EXTENSION_API_ONLY: YES
